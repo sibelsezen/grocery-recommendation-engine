@@ -1,3 +1,11 @@
+
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install pandas numpy matplotlib seaborn ipykernel
+
+python -m pip install notebook
+
+
 # Grocery Recommendation Engine
 
 Can personalized recommendations surface more relevant, previously unpurchased grocery products than a top-10 popularity list?
