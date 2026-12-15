@@ -2,6 +2,8 @@
 
 The project measures whether grocery recommendations based on purchase history can beat a popularity baseline. Follow the course order and use the same product eligibility rules and held-out targets for all four methods.
 
+Follow Tasks 1–12 in the single [project notebook](notebooks/01_data_profiling.ipynb). The [README](README.md#run-the-notebook) gives the environment and data setup.
+
 ## Tasks 1-4 — before you model anything
 
 | Course task | Verified analysis |
@@ -45,4 +47,4 @@ Item-item compares product columns. User-user compares customer rows. Factorisat
 | README with data, weighting, protocol, metrics, and fallback | [Available](README.md) |
 | Four-column decision log with measured trade-offs | [Available](DECISION_LOG.md) |
 | One-page recommendation for the growth team | [Available](GROWTH_RECOMMENDATION.md) |
-| Repository executable from a clean checkout with the local CSV | Pending. The GitHub notebook is empty. |
+| Repository executable from a clean checkout with the local CSV | [Single project notebook](notebooks/01_data_profiling.ipynb) and [run instructions](README.md#run-the-notebook). |
