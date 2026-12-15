@@ -29,11 +29,20 @@ Recall@10 is the fraction of hidden targets found in the top ten. NDCG@10 reward
 
 Show training-set best-sellers to customers with no known purchases. For customers with at least one known SKU, rank candidates with item-item, exclude known purchases, and fill any remaining slots with popular products. Customers with one known SKU use that product as the starting point. The two cold-start examples verified list generation and the exclusion rule. Ranking quality for customers with zero or one known SKU remains unmeasured.
 
-## Repository status
+## Run the notebook
 
-The results above were verified in the working notebook during the course. The current GitHub checkout contains the documentation and an empty [profiling notebook](notebooks/01_data_profiling.ipynb). Clean-checkout execution remains an outstanding course requirement.
+[01_data_profiling.ipynb](notebooks/01_data_profiling.ipynb) is the single project notebook for Tasks 1–12, from profiling through cold start and the decision log. The growth-team write-up is linked below.
 
-Keep `recom_v2.csv` at `data/recom_v2.csv` locally. Git ignores that directory. The working notebook uses Python, pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Jupyter.
+1. Place the course CSV at `data/recom_v2.csv`. Git ignores that directory.
+2. From the repository root, create a Python environment and install the dependencies.
+
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install pandas numpy scipy scikit-learn matplotlib notebook ipykernel
+   ```
+
+3. From the `notebooks/` directory, launch Jupyter and open `01_data_profiling.ipynb`. Select the environment you created and run the cells in order. The notebook expects `../data/recom_v2.csv` relative to that directory. The `%pip` cells are optional once the dependencies are installed.
 
 - [Project roadmap](PROJECT_PLAN.md)
 - [Decision log](DECISION_LOG.md)
